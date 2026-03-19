@@ -34,17 +34,18 @@ A comprehensive Django web application that uses Google's Gemini AI to conduct r
 
 ## Tech Stack
 
-- **Backend**: Python 3, Django 5.2
+- **Backend**: Python 3.9+, Django 4.2 LTS (also compatible with Django 5.x on Python 3.10+)
 - **AI Integration**: Google Gemini API (gemini-pro)
 - **Frontend**: HTML5, CSS3, JavaScript (Bootstrap 5)
 - **File Processing**: PyPDF2, docx2txt
+- **Environment**: python-dotenv for configuration management
 - **Database**: SQLite (development) / PostgreSQL (production)
 - **Deployment**: Ready for Heroku, AWS, or any Django-compatible hosting
 
 ## Installation & Setup
 
 ### Prerequisites
-- Python 3.8+
+- Python 3.9+ (Python 3.10+ recommended for Django 5.x support)
 - pip package manager
 - Google Gemini API key
 
