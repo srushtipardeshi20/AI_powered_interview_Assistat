@@ -50,12 +50,29 @@ A comprehensive Django web application that uses Google's Gemini AI to conduct r
 
 ### 1. Clone & Setup
 ```bash
+# Create a virtual environment
+python -m venv venv
+
+# Activate the virtual environment
+# On Windows (Command Prompt):
+venv\Scripts\activate
+# On Windows (PowerShell):
+venv\Scripts\Activate.ps1
+# On macOS / Linux:
+source venv/bin/activate
+
 # Navigate to the project directory
 cd interview_project/
 
 # Install dependencies (note: requirements.txt is in parent directory)
 pip install -r ../requirements.txt
 ```
+
+> **Troubleshooting `venv\Scripts\activate`:**
+> - **"not recognized" or "not found"**: Make sure you created the virtual environment first with `python -m venv venv` and that you are in the directory containing the `venv` folder.
+> - **PowerShell execution policy error**: Run `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned` then try `venv\Scripts\Activate.ps1` again.
+> - **macOS/Linux users**: Use `source venv/bin/activate` instead -- the `Scripts` folder only exists on Windows.
+> - **Using `python3` instead of `python`**: On some systems the command is `python3 -m venv venv`.
 
 ### 2. Environment Variables
 Create a `.env` file in the project root (`interview_project/.env`):
